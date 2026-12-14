@@ -25,6 +25,10 @@ python -m unittest -v
 
 ## Production notes
 
-Real reconciliation also needs fees, FX, refunds, chargebacks and a queue of unresolved breaks with owners. See the [reconciliation glossary entry](https://finchain-solutions.com/en/glossary/reconciliation/).
+Real reconciliation also needs fees, FX, refunds, chargebacks and a queue of unresolved breaks with owners.
+
+## Background
+
+[Payment reconciliation: how to match your ledger with settlement files](https://finchain-solutions.com/en/insights/payment-reconciliation-ledger-settlement/) · [Reconciliation glossary entry](https://finchain-solutions.com/en/glossary/reconciliation/)
 
 Built by [FinChain Solutions](https://finchain-solutions.com/en/). MIT licence. Example code: review it against your own requirements before you use it with real money.
